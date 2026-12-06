@@ -1,91 +1,135 @@
-<h1 align="center">Hi, I'm Izzedeen Alfarra</h1>
- 
+<a href="https://www.izzedeen.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="100%" alt="Izzedeen Alfarra (z4dev), Software Engineer: Backend and AI. TypeScript, Node.js, NestJS, PostgreSQL, HL7 FHIR R4, AI Agents, RAG">
+  </picture>
+</a>
+
+<h1 align="center">Izzedeen Alfarra · Backend & AI Software Engineer</h1>
+
 <p align="center">
-  <a href="https://www.izzedeen.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=B69CFF&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+Backend+%26+AI;I+build+the+systems+behind+the+screen;FHIR+claims+%C2%B7+Integrations+%C2%B7+AI+Agents" alt="Software Engineer · Backend & AI · I build the systems behind the screen">
-  </a>
+  Node.js · TypeScript · NestJS backend engineer building <b>HL7 FHIR R4</b> health insurance claims systems,<br>
+  national <b>e-claims integrations</b>, and <b>AI agents & RAG</b> apps. From Khan Younis, Gaza · based in Cairo, Egypt.
 </p>
- 
+
 <p align="center">
-  <a href="https://www.izzedeen.com"><img src="https://img.shields.io/badge/Website-izzedeen.com-b69cff?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://linkedin.com/in/z4dev"><img src="https://img.shields.io/badge/LinkedIn-z4dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://youtube.com/@EzzAldeenDev"><img src="https://img.shields.io/badge/YouTube-EzzAldeenDev-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://instagram.com/z4dev"><img src="https://img.shields.io/badge/Instagram-z4dev-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <img src="https://komarev.com/ghpvc/?username=z4dev&style=flat-square&color=b69cff&label=Profile+views" alt="Profile views">
+  <a href="https://www.izzedeen.com"><img src="https://img.shields.io/badge/izzedeen.com-b69cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Izzedeen Alfarra website"></a>
+  <a href="https://linkedin.com/in/z4dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Izzedeen Alfarra on LinkedIn"></a>
+  <a href="https://youtube.com/@EzzAldeenDev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="EzzAldeenDev on YouTube"></a>
+  <a href="https://instagram.com/z4dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="z4dev on Instagram"></a>
 </p>
- 
-<p align="center"><b>Backend engineer from Khan Younis, Gaza, based in Cairo.</b><br>I move real money and real medical data between systems that were never designed to talk to each other.</p>
- 
----
- 
-### `$ whoami`
- 
-```yaml
-name:     Izzedeen Alfarra (z4dev)
-role:     Software Engineer & Integration Officer @ Kayan Health Tech
-also:     Freelance Full Stack Engineer @ Coderz (SaaS for Salla merchants)
-focus:    Backend · Integrations · AI Agents · RAG · LLM apps
-studying: Computer Systems Engineering @ Al-Azhar University – Gaza
-location: Cairo, Egypt (remote)
-langs:    Arabic, English
-```
- 
-### `$ cat ~/now.md`
- 
-- **Running a FHIR R4 claims switch** at Kayan that routes health insurance claims from providers to payers, including deduplication and validation on the hot path.
-- **National e-claims integrations:** Dhamani (Oman), FSA and NAPHIS.
-- **On the team behind** an AI e-claims fraud detector and a medical ICD/CPT code scraper.
-- **Building AI agents and RAG apps** on the side, and shipping full stack features for Salla merchants at Coderz.
-- **Explaining how tech works** on LinkedIn, Instagram and YouTube, because understanding how things work makes life better.
- 
-### `$ ls ~/stack`
- 
+
+<br>
+
+## About me
+
+I'm a software engineer who works where systems were never designed to talk to each other, and makes them talk.
+
+- **At Kayan Health Tech** I build and run a FHIR R4 claims switch that routes health insurance claims from providers to payers, and I ship national e-claims integrations: **Dhamani (Oman), FSA and NAPHIS**. The team also built an AI e-claims fraud detector and a medical ICD/CPT code scraper.
+- **At Coderz** I work part-time as a full stack engineer on a SaaS for Salla merchants.
+- **On the side** I build AI agents, RAG pipelines and LLM apps.
+- **Online** I explain how tech works on LinkedIn, Instagram and YouTube, because understanding how things work makes life better.
+- **Studying** Computer Systems Engineering at Al-Azhar University – Gaza.
+
+## Tech stack
+
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,postgres,mongodb,prisma,docker,linux,git,react&theme=dark" alt="TypeScript, JavaScript, Node.js, NestJS, Express, PostgreSQL, MongoDB, Prisma, Docker, Linux, Git, React">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,postgres,mongodb,prisma,docker,linux,git,react&perline=12" alt="Tech stack: TypeScript, JavaScript, Node.js, NestJS, Express, PostgreSQL, MongoDB, Prisma, Docker, Linux, Git, React">
 </p>
- 
+
 | Area | Tools |
 |---|---|
-| **Backend** | Node.js · TypeScript · NestJS · Express · REST · GraphQL · WebSockets |
-| **Data** | PostgreSQL · PostGIS · MongoDB · Prisma · TypeORM |
-| **Healthcare** | HL7 FHIR R4 · E-Claims · ICD / CPT |
-| **AI** | LLMs · RAG · AI Agents · OCR |
-| **Ops** | Docker · Linux · Git |
- 
-### `$ ls ~/projects --featured`
- 
-| Project | What it does | Stack |
+| **Backend** | Node.js · TypeScript · NestJS · Express · REST APIs · GraphQL · WebSockets |
+| **Databases** | PostgreSQL · PostGIS · MongoDB · Prisma · TypeORM |
+| **Healthcare interoperability** | HL7 FHIR R4 · E-Claims · ICD-10 / CPT |
+| **AI engineering** | LLMs · RAG · AI Agents · OCR |
+| **DevOps** | Docker · Linux · Git |
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Najat APP API](https://github.com/z4dev/graduation-project-api)
+Backend for humanitarian aid: hospital tracking and danger-zone reporting with geospatial queries.
+
+`NestJS` `PostGIS` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### [AI Image Converter](https://github.com/z4dev/img-converter)
+AI image editor that converts images into many shapes.
+
+`TypeScript` `React` `AI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [E-commerce REST API](https://github.com/z4dev/e-commerce-api)
+REST API for an e-commerce store built with Node.js and Express.
+
+`Node.js` `Express` `REST`
+
+</td>
+<td width="50%" valign="top">
+
+### [NestJS + TypeORM API](https://github.com/z4dev/NestJS-TypeORM)
+NestJS REST API using TypeORM with MySQL.
+
+`NestJS` `TypeORM` `MySQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [URL Shortener Service](https://github.com/z4dev/url-shortner-service)
+A URL shortener service built with Node.js.
+
+`Node.js` `Backend`
+
+</td>
+<td width="50%" valign="top">
+
+### [Junior → Senior Backend Roadmap](https://github.com/z4dev/senior-backend-engineer)
+An 18–24 month roadmap from junior to senior backend engineer.
+
+`Roadmap` `Career`
+
+</td>
+</tr>
+</table>
+
+## Experience
+
+| When | Role | Company |
 |---|---|---|
-| [**graduation-project-api**](https://github.com/z4dev/graduation-project-api) | **Najat APP:** backend for humanitarian aid, hospital tracking and danger-zone reporting | NestJS · PostGIS · Docker |
-| [**img-converter**](https://github.com/z4dev/img-converter) | AI image editor that converts images into many shapes | TypeScript · React · AI |
-| [**e-commerce-api**](https://github.com/z4dev/e-commerce-api) | E-commerce REST API | Node.js · Express |
-| [**NestJS-TypeORM**](https://github.com/z4dev/NestJS-TypeORM) | NestJS REST API with TypeORM and MySQL | NestJS · TypeORM |
-| [**url-shortner-service**](https://github.com/z4dev/url-shortner-service) | URL shortener service | Node.js |
-| [**senior-backend-engineer**](https://github.com/z4dev/senior-backend-engineer) | An 18–24 month roadmap from junior to senior backend engineer | Roadmap |
- 
-### `$ git log --oneline career`
- 
-```text
-2026-08  Mid-Level Software Engineer & Integration Officer · Kayan Health Tech
-2026-07  Freelance Full Stack Engineer · Coderz
-2025-09  Backend Engineer · Kayan Health Tech
-2025-08  Intern · Kayan Health Tech
-2024-06  Backend Developer · DigiFly Group
-```
- 
-### `$ git log --stats`
- 
+| 2026 – now | Mid-Level Software Engineer & Integration Officer | Kayan Health Tech |
+| 2026 – now | Full Stack Engineer (freelance) | Coderz |
+| 2025 – 2026 | Backend Engineer | Kayan Health Tech |
+| 2024 | Backend Developer | DigiFly Group |
+
+## GitHub activity
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=z4dev&theme=tokyonight&hide_border=true&background=0d1117&ring=b69cff&fire=b69cff&currStreakLabel=3fb6d8" alt="GitHub streak for z4dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=z4dev&theme=tokyonight&hide_border=true&background=0d1117&ring=b69cff&fire=b69cff&currStreakLabel=b69cff">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=z4dev&theme=default&hide_border=true&background=ffffff&ring=8250df&fire=8250df&currStreakLabel=8250df">
+    <img src="https://streak-stats.demolab.com?user=z4dev&theme=tokyonight&hide_border=true&background=0d1117&ring=b69cff&fire=b69cff&currStreakLabel=b69cff" alt="Izzedeen Alfarra GitHub contribution streak">
+  </picture>
 </p>
- 
-### `$ ./coffee-chat.sh`
- 
-Working on AI agents, backend systems or healthcare integrations, or just getting into the field? Let's talk and swap ideas.
- 
+
+## Let's talk
+
+Working on AI agents, backend systems or healthcare integrations, or just getting into the field? Let's swap ideas.
+
 <p align="center">
-  <a href="https://www.izzedeen.com"><img src="https://img.shields.io/badge/Book_a_Coffee_Chat-izzedeen.com-b69cff?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Book a Coffee Chat"></a>
+  <a href="https://www.izzedeen.com"><img src="https://img.shields.io/badge/Book_a_Coffee_Chat-izzedeen.com-b69cff?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Book a coffee chat with Izzedeen Alfarra"></a>
 </p>
- 
-<p align="center"><sub>Izzedeen Alfarra | z4dev</sub></p>
- 
+
+<p align="center"><sub>Izzedeen Alfarra | z4dev · <a href="https://www.izzedeen.com">izzedeen.com</a></sub></p>
